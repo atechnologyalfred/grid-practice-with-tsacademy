@@ -1,0 +1,130 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+
+
+
+.accounts {
+    display: grid;
+    grid-template-columns: 4fr 2fr;
+    grid-template-rows: 200px repeat(3, 1fr) 100px;
+    gap: 1rem;
+    width: 80%;
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.account {
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    background-color: #8e008e;
+}
+.balance {
+    grid-column: span 2;
+    background-color: cyan;
+}
+.movement {
+    grid-row: 2/span 3;
+    background-color: navy;
+}
+.summary {
+    grid-row: 5/6;
+    background-color: orange;
+}
+.time {
+    grid-column: 2/3;
+    background-color: lightgray;
+}
+
+
+
+
+.grid-two, .grid-three, .grid-four {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 6px;
+    max-width: 100%;
+    width: 80%;
+    height: 60vh;
+    margin: 0 auto;
+}
+.grid-three {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+.grid-four {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 1fr); 
+    padding: 2rem;
+    background-color: rgb(214, 102, 10); 
+}
+.i {
+    background-color: white;
+}
+.item, .box, .i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.first {
+    background-color: green;
+    grid-row: 1/span2;
+}
+.second {
+    background-color: green;
+    grid-column: 2/4;
+}
+.third, .a {
+    background-color: red;
+}
+.four, .b {
+    background-color: yellow;
+}
+.five, .c, .f {
+    background-color: red;
+}
+.six {
+    background-color: green;
+    grid-row: 2/4;
+    grid-column: 4/5;
+}
+.seven, .d {
+    background-color: red;
+}
+.eight, .e {
+    background-color: yellow;
+}
+.e {
+    grid-row: 2/4;
+    grid-column: 2/4;
+
+}
+
+.i-two {
+    background-color: green;
+    grid-row: 2/4;
+    grid-column: 4/6;
+}
+
+
+
+@media(max-width: 768px) {
+    .grid-two {
+        width: 100%;
+        height: 100%;
+    }
+    .item {
+        font-size: 1.4rem;
+    }
+}
